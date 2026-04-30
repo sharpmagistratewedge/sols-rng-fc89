@@ -1,4 +1,4 @@
-
+Experience sol's rng like never before with advanced sol's rng Script, the #1 Script. Includes no clip and custom skins for unbeatable performance.
 
 
 
